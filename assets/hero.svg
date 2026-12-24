@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Stephen Jeremiah Haruna - Full-stack developer">
+<defs>
+<linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#0b1026"><animate attributeName="stop-color" values="#0b1026;#1a0533;#062a2a;#0b1026" dur="14s" repeatCount="indefinite"/></stop>
+<stop offset="55%" stop-color="#123"><animate attributeName="stop-color" values="#13294b;#3b0764;#0f3d3e;#13294b" dur="14s" repeatCount="indefinite"/></stop>
+<stop offset="100%" stop-color="#0ea5a4"><animate attributeName="stop-color" values="#0ea5a4;#7c3aed;#f59e0b;#0ea5a4" dur="14s" repeatCount="indefinite"/></stop>
+</linearGradient>
+<linearGradient id="txt" x1="0%" x2="100%"><stop offset="0%" stop-color="#fff"/><stop offset="50%" stop-color="#7dd3fc"/><stop offset="100%" stop-color="#f0abfc"/>
+<animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="8s" repeatCount="indefinite"/></linearGradient>
+</defs>
+<rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+<g fill="#ffffff" opacity="0.55">
+<circle cx="120" cy="60" r="2"><animate attributeName="cy" values="60;42;60" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="1050" cy="70" r="3"><animate attributeName="cy" values="70;92;70" dur="6s" repeatCount="indefinite"/></circle>
+<circle cx="920" cy="240" r="2"><animate attributeName="cy" values="240;218;240" dur="7s" repeatCount="indefinite"/></circle>
+<circle cx="240" cy="250" r="2.5"><animate attributeName="cy" values="250;232;250" dur="5.5s" repeatCount="indefinite"/></circle>
+</g>
+<path d="M0,260 C200,210 350,300 600,255 C850,210 1000,295 1200,250 L1200,320 L0,320 Z" fill="#ffffff" opacity="0.10">
+<animate attributeName="d" values="M0,260 C200,210 350,300 600,255 C850,210 1000,295 1200,250 L1200,320 L0,320 Z;M0,245 C220,295 380,215 620,265 C860,310 1020,225 1200,270 L1200,320 L0,320 Z;M0,260 C200,210 350,300 600,255 C850,210 1000,295 1200,250 L1200,320 L0,320 Z" dur="9s" repeatCount="indefinite"/></path>
+<text x="600" y="118" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="54" font-weight="800" fill="url(#txt)">Stephen Jeremiah Haruna</text>
+<text x="600" y="168" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="27" fill="#e5e7eb">Full-stack developer · Kaduna, Nigeria · Building for the web</text>
+<text x="600" y="218" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="21" fill="#a5f3fc">React · TypeScript · Node.js · PostgreSQL · Stellar / Soroban</text>
+</svg>

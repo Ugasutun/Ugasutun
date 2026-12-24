@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="54" viewBox="0 0 900 54" role="img" aria-label="I build web products, grant platforms, booking systems and real-time apps">
+<rect width="900" height="54" rx="12" fill="#0d1117"/>
+<text x="28" y="36" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="24" fill="#7ee787">&gt;</text>
+<g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="24" fill="#e6edf3">
+<text x="62" y="36" opacity="0">I build web products people can actually use.<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.22;0.25;1" dur="16s" repeatCount="indefinite"/></text>
+<text x="62" y="36" opacity="0">Transparent grant funding on Stellar.<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.25;0.30;0.47;0.50;1" dur="16s" repeatCount="indefinite"/></text>
+<text x="62" y="36" opacity="0">Booking systems, APIs and real-time apps.<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.50;0.55;0.72;0.75;1" dur="16s" repeatCount="indefinite"/></text>
+<text x="62" y="36" opacity="0">Open to remote full-stack roles.<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.75;0.80;0.97;1" dur="16s" repeatCount="indefinite"/></text>
+</g>
+<rect x="850" y="16" width="10" height="26" fill="#7ee787"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+</svg>
